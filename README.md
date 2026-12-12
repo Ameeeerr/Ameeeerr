@@ -11,7 +11,7 @@ I enjoy building practical projects, solving problems, and learning how software
 - **Tools:** Git, GitHub, Linux
 
 ### Currently Working On
-- Building [Run Signal](https://github.com/Ameeeerr) — a tool for analyzing flaky browser tests.
+- Building [Run Signal](https://github.com/Ameeeerr/Browser-Test-Runner-Flaky-Test-Detector) — a tool for analyzing flaky browser tests.
 - Improving my Python and data structures & algorithms skills.
 - Exploring software testing, automation, and backend development.
 
