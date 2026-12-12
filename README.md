@@ -16,4 +16,4 @@ I enjoy building projects, solving problems, and learning how software works und
 - Exploring software testing, automation, and backend development.
 
 ### Connect With Me
-- [Linkedin]([https://github.com/Ameeeerr](https://www.linkedin.com/in/ameer-ali-a79b24308/))
+- [Linkedin]((https://www.linkedin.com/in/ameer-ali-a79b24308/))
