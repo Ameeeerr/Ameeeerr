@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ameer 👋
 
-<!--
-**Ameeeerr/Ameeeerr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student preparing for a career in software engineering.
 
-Here are some ideas to get you started:
+I enjoy building projects, solving problems, and learning how software works under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+- **Languages:** Python, Java
+- **Backend:** FastAPI, Flask
+- **Testing:** Playwright, pytest
+- **Tools:** Git, GitHub, Linux
+
+### Currently Working On
+- Building Run Signal, a tool for analyzing flaky browser tests.
+- Improving my Python and data structures & algorithms skills.
+- Exploring software testing, automation, and backend development.
+
+### Connect With Me
+- [Linkedin]([https://github.com/Ameeeerr](https://www.linkedin.com/in/ameer-ali-a79b24308/))
