@@ -1,8 +1,8 @@
 # Hi, I'm Ameer 👋
 
-I'm a Computer Science student preparing for a career in software engineering.
+I'm a Computer Science student at Metropolitan State University preparing for a career in software engineering.
 
-I enjoy building projects, solving problems, and learning how software works under the hood.
+I enjoy building practical projects, solving problems, and learning how software works under the hood.
 
 ### Technologies & Tools
 - **Languages:** Python, Java
@@ -11,9 +11,10 @@ I enjoy building projects, solving problems, and learning how software works und
 - **Tools:** Git, GitHub, Linux
 
 ### Currently Working On
-- Building Run Signal, a tool for analyzing flaky browser tests.
+- Building [Run Signal](https://github.com/Ameeeerr) — a tool for analyzing flaky browser tests.
 - Improving my Python and data structures & algorithms skills.
 - Exploring software testing, automation, and backend development.
 
 ### Connect With Me
-- [Linkedin](https://www.linkedin.com/in/ameer-ali-a79b24308/)
+- [LinkedIn](https://www.linkedin.com/in/ameer-ali-a79b24308/)
+- [GitHub](https://github.com/Ameeeerr)
